@@ -1,0 +1,10 @@
+local TeleportService = game:GetService("TeleportService")
+local Players = game:GetService("Players")
+
+local player = Players.LocalPlayer
+local placeId = game.PlaceId
+local jobId = game.JobId  -- This is the current server's unique ID
+
+-- This will attempt to rejoin the exact same server
+-- Note: If the server is full or shutting down, Roblox may put you in a similar one instead
+TeleportService:TeleportToPlaceInstance(placeId, jobId, player)
